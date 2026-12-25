@@ -41,7 +41,7 @@ The README says that this is a rewritten version that "may not reproduce the ori
 - `pose_regression/`: the network; weights on Hugging Face (`siyan824/profusion_pr`, public).
 - `randomized_optimization/`: C++/CUDA search and TSDF fusion with a pybind11 module; needs OpenCV with CUDA.
 - `configs/`: one controller file and one data file each for FemtoBolt, FastCaMo and ETH3D (`cs1`).
-- No evaluation script, no ground truth and no TUM settings. No issues and no other branches at the time of the test.
+- No evaluation script, no ground truth and no TUM settings. Two issues (the release date, and hosting the example data on Hugging Face), none about results; no other branches.
 
 ## Steps
 
